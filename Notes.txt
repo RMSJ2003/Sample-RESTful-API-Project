@@ -1,0 +1,10 @@
+Install eslint and prettier vs code extension.
+
+npm i eslint prettier eslint-config-prettier eslint-plugin-prettier eslint-config-airbnb 
+eslint-plugin-node eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-react --save-dev
+
+Visit the eslint docs to know how to config your coding rules.
+
+ndb NPM package is a nodejs debugger. It will run the port too.
+
+Data Sanitization means to clean all the data that comes into the application from malicious code.
